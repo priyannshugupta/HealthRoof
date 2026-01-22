@@ -1,0 +1,39 @@
+# virtual env
+venv/
+
+# Model files
+models/*.h5
+models/*.pkl
+models/*.sav
+models/*.dat
+
+# Documents
+Review PPT's/
+
+# python junk
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# ALL medical image datasets
+Brain Tumor Detection/
+Alzheimer Detection/
+Breast Cancer Detection/
+Covid Detection/
+Diabetes Detection/
+Heart Disease Detection/
+Pneumonia Detection/
+
+# uploads
+static/uploads/
+
+# images (extra safety)
+*.jpg
+*.jpeg
+*.png
